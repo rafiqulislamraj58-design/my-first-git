@@ -1,7 +1,9 @@
 #one time each project to start git
 git init
+#every time to add
 git add README.md
 git commit -m "first commit"
+#every time you commit
 git branch -M main
 git remote add origin https://github.com/rafiqulislamraj58-design/my-first-git.git
 git push -u origin main
